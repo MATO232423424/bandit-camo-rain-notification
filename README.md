@@ -33,3 +33,5 @@ Want to stay updated and never miss another Rain?
 👉 **Discord Invite:** https://discord.gg/wd4pEPD3GP
 
 🌧️ **Every Rain. Every Alert. Never Miss Out.**
+
+https://github.com/MATO232423424/bandit-camo-rain-notification/blob/main/B197DF5D-9CB6-4E22-B873-7B3401866295.png?raw=true
